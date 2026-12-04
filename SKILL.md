@@ -5,6 +5,14 @@ description: Use when resuming, replanning, or assessing an implementation in pr
 
 # Implementation Salvage Threshold
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 実装 | 途中の実装を再開する |
+| 計画 | 進行中の実装を再計画する |
+| レビュー | 途中の実装を評価する |
+
 ## Apply when implementation falls behind
 
 Apply this skill when changed assumptions, design, or plans leave an in-progress implementation behind the latest confirmed state.
